@@ -252,14 +252,7 @@ st.write(
 )
 
 with st.sidebar:
-    st.header("Acerca del proyecto")
-    st.write("Modelo CNN entrenado en Google Colab con el dataset PlantVillage (15 clases).")
-    st.write("**Cultivos:** tomate, papa y chile pimiento.")
-    st.write("**Consejos para la foto:**")
-    st.write("- Una sola hoja, bien iluminada.")
-    st.write("- Fondo sencillo.")
-    st.write("- Que la hoja ocupe casi toda la imagen.")
-    st.caption("Computación en la Nube - Ing. Asalia Zavala")
+    st.header("Computación en la Nube - Josue Ventura")
 
 modelo, clases = cargar_modelo()
 
