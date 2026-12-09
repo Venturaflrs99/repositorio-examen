@@ -244,7 +244,7 @@ def crear_reporte(info, confianza):
 
 
 # ---------- Interfaz ----------
-st.title("AgroCloud AI")
+st.title("Visión por Computadora — Diagnóstico Inteligente de Cultivos (AgroCloud AI)")
 st.subheader("Diagnóstico inteligente de cultivos")
 st.write(
     "Sube la foto de una hoja de **tomate, papa o chile pimiento**. "
